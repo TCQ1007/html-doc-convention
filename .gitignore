@@ -1,0 +1,3 @@
+# Claude local config (may contain tokens)
+.claude/*.local.json
+.claude/settings.local.json
